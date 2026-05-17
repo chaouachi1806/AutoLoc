@@ -1,0 +1,4 @@
+out/
+*.dat
+*.class
+.DS_Store
